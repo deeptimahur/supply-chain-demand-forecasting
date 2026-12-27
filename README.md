@@ -138,4 +138,6 @@ On macOS/Linux, activate the virtual environment with `source .venv/bin/activate
 Chen, D. (2015). *Online Retail* [Dataset]. UCI Machine Learning Repository.  
 DOI: [10.24432/C5BW33](https://doi.org/10.24432/C5BW33) · License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Source: [archive.ics.uci.edu/dataset/352/online+retail](https://archive.ics.uci.edu/dataset/352/online+retail).
 
-The included dataset (`data/daily_uk_sales.csv.gz`) is transformed from the original source with attribution retained. *(Note: This portfolio repository was prepared with AI assistance; be sure to run, review, and adapt the code so you can explain every modeling and business decision.)*
+The included dataset (`data/daily_uk_sales.csv.gz`) is transformed from the original source with attribution retained.
+
+**Portfolio provenance:** This original portfolio implementation was developed with AI assistance. The dataset is credited above.
